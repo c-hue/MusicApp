@@ -1,0 +1,4 @@
+Test songs when adding a new song to the library:
+1. Kalimba - Mr.Scruff (https://www.learningcontainer.com/wp-content/uploads/2020/02/Kalimba.mp3)
+2. Sunny - Bensound (https://www.bensound.com/bensound-music/bensound-sunny.mp3)
+3. Rumble - Bensound (https://www.bensound.com/bensound-music/bensound-rumble.mp3)
